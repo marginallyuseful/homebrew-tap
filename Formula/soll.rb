@@ -1,22 +1,22 @@
 class Soll < Formula
   desc "Static import graph analyzer"
   homepage "https://github.com/marginallyuseful/soll"
-  version "soll-0.0.1-02479f3f"
+  version "soll-0.0.1-72fb9b3c"
   license :cannot_represent
 
   on_macos do
-    url "https://github.com/marginallyuseful/homebrew-tap/releases/download/soll-0.0.1-02479f3f/soll-macos-arm64"
-    sha256 "944274fd440838223fa1c71f182d213d78c181c33fe3ae87503c298ab0c1c7c3"
+    url "https://github.com/marginallyuseful/homebrew-tap/releases/download/soll-0.0.1-72fb9b3c/soll-macos-arm64"
+    sha256 "1b81291a129acb97453db7859b37d6aeab0a581544f6b6a99c10956bfc7ce77f"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/marginallyuseful/homebrew-tap/releases/download/soll-0.0.1-02479f3f/soll-linux-arm64"
-      sha256 "042359f61e268ec82f134b17b22416838449a91ef07a65369e824ebb597d86f1"
+      url "https://github.com/marginallyuseful/homebrew-tap/releases/download/soll-0.0.1-72fb9b3c/soll-linux-arm64"
+      sha256 "0e32789acf99818908621a2d129a955aba3ea8110870a1b80ed33435ddaf1fd3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/marginallyuseful/homebrew-tap/releases/download/soll-0.0.1-02479f3f/soll-linux-x64"
-      sha256 "913582a55e7841dd35d5ae6f8430f0d301e3514b422ffe463708549318e8be0b"
+      url "https://github.com/marginallyuseful/homebrew-tap/releases/download/soll-0.0.1-72fb9b3c/soll-linux-x64"
+      sha256 "c1bfccd93935dc0d44123e5135f88f0c9f3ead17b6ed226f3c6f7545130ecedb"
     end
   end
 
